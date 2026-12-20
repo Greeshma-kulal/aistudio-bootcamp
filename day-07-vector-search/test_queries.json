@@ -1,0 +1,42 @@
+[
+    {
+        "query": "Why is my electric motor getting too hot?",
+        "expected_id": 1
+    },
+    {
+        "query": "My pump cannot maintain water pressure",
+        "expected_id": 5
+    },
+    {
+        "query": "How can we forecast machine breakdowns?",
+        "expected_id": 9
+    },
+    {
+        "query": "The conveyor belt keeps slipping",
+        "expected_id": 11
+    },
+    {
+        "query": "Why is the electrical breaker switching off?",
+        "expected_id": 18
+    },
+    {
+        "query": "Which device measures mechanical vibrations?",
+        "expected_id": 21
+    },
+    {
+        "query": "How do I verify the accuracy of a sensor?",
+        "expected_id": 23
+    },
+    {
+        "query": "How to find the underlying reason for a failure?",
+        "expected_id": 35
+    },
+    {
+        "query": "What is the average time needed to repair equipment?",
+        "expected_id": 41
+    },
+    {
+        "query": "Virtual model of a physical machine",
+        "expected_id": 49
+    }
+]
