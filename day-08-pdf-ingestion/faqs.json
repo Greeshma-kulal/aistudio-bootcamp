@@ -1,0 +1,252 @@
+[
+    {
+        "id": 1,
+        "question": "What causes motor overheating?",
+        "answer": "Overloading, poor ventilation or bearing friction."
+    },
+    {
+        "id": 2,
+        "question": "Why is the motor vibrating?",
+        "answer": "Possible causes include imbalance, misalignment and worn bearings."
+    },
+    {
+        "id": 3,
+        "question": "What causes bearing failure?",
+        "answer": "Poor lubrication, contamination or excessive load."
+    },
+    {
+        "id": 4,
+        "question": "How can bearing temperature be monitored?",
+        "answer": "Use a suitable temperature sensor and monitoring system."
+    },
+    {
+        "id": 5,
+        "question": "Why does a pump lose pressure?",
+        "answer": "Possible causes include blockage, leakage or impeller damage."
+    },
+    {
+        "id": 6,
+        "question": "What causes pump cavitation?",
+        "answer": "Insufficient pressure at the pump inlet."
+    },
+    {
+        "id": 7,
+        "question": "Why is the pump making noise?",
+        "answer": "Possible causes include cavitation or mechanical wear."
+    },
+    {
+        "id": 8,
+        "question": "What is preventive maintenance?",
+        "answer": "Scheduled maintenance to reduce equipment failures."
+    },
+    {
+        "id": 9,
+        "question": "What is predictive maintenance?",
+        "answer": "Using equipment condition data to predict possible failures."
+    },
+    {
+        "id": 10,
+        "question": "What is corrective maintenance?",
+        "answer": "Repairing equipment after a fault has been detected."
+    },
+    {
+        "id": 11,
+        "question": "Why does a conveyor belt slip?",
+        "answer": "Incorrect belt tension, wear or contamination."
+    },
+    {
+        "id": 12,
+        "question": "What causes conveyor misalignment?",
+        "answer": "Uneven loading or incorrect roller alignment."
+    },
+    {
+        "id": 13,
+        "question": "Why does a gearbox overheat?",
+        "answer": "Possible causes include inadequate lubrication or excessive load."
+    },
+    {
+        "id": 14,
+        "question": "What causes gearbox noise?",
+        "answer": "Worn gears, damaged bearings or misalignment."
+    },
+    {
+        "id": 15,
+        "question": "What is equipment downtime?",
+        "answer": "The period during which equipment is unavailable."
+    },
+    {
+        "id": 16,
+        "question": "What is an emergency stop?",
+        "answer": "A safety control used to stop equipment in an emergency."
+    },
+    {
+        "id": 17,
+        "question": "What causes electrical short circuits?",
+        "answer": "Damaged insulation or unintended electrical contact."
+    },
+    {
+        "id": 18,
+        "question": "Why does a circuit breaker trip?",
+        "answer": "Overcurrent, short circuits or other electrical faults."
+    },
+    {
+        "id": 19,
+        "question": "What is a pressure sensor?",
+        "answer": "A device that measures fluid or gas pressure."
+    },
+    {
+        "id": 20,
+        "question": "What is a temperature sensor?",
+        "answer": "A device that measures temperature."
+    },
+    {
+        "id": 21,
+        "question": "What is a vibration sensor?",
+        "answer": "A device that measures mechanical vibration."
+    },
+    {
+        "id": 22,
+        "question": "What is a proximity sensor?",
+        "answer": "A sensor that detects nearby objects without physical contact."
+    },
+    {
+        "id": 23,
+        "question": "What is sensor calibration?",
+        "answer": "Checking sensor readings against a known reference."
+    },
+    {
+        "id": 24,
+        "question": "What is PLC?",
+        "answer": "A programmable logic controller used for industrial automation."
+    },
+    {
+        "id": 25,
+        "question": "What is SCADA?",
+        "answer": "A system for supervisory control and data acquisition."
+    },
+    {
+        "id": 26,
+        "question": "What is industrial IoT?",
+        "answer": "Connected industrial devices that exchange operational data."
+    },
+    {
+        "id": 27,
+        "question": "What causes hydraulic leakage?",
+        "answer": "Damaged seals, loose connections or worn components."
+    },
+    {
+        "id": 28,
+        "question": "Why does hydraulic oil overheat?",
+        "answer": "Possible causes include excessive load or cooling problems."
+    },
+    {
+        "id": 29,
+        "question": "What is lubrication?",
+        "answer": "Applying lubricant to reduce friction between moving surfaces."
+    },
+    {
+        "id": 30,
+        "question": "What causes excessive friction?",
+        "answer": "Insufficient lubrication or damaged contacting surfaces."
+    },
+    {
+        "id": 31,
+        "question": "What is corrosion?",
+        "answer": "Material deterioration caused by chemical or environmental reactions."
+    },
+    {
+        "id": 32,
+        "question": "What is equipment inspection?",
+        "answer": "Examining equipment to identify defects or abnormal conditions."
+    },
+    {
+        "id": 33,
+        "question": "What is a maintenance schedule?",
+        "answer": "A planned timetable for maintenance activities."
+    },
+    {
+        "id": 34,
+        "question": "What is a work order?",
+        "answer": "A document describing an assigned maintenance task."
+    },
+    {
+        "id": 35,
+        "question": "What is root cause analysis?",
+        "answer": "A method for identifying the underlying cause of a problem."
+    },
+    {
+        "id": 36,
+        "question": "What is fault detection?",
+        "answer": "Identifying abnormal equipment conditions."
+    },
+    {
+        "id": 37,
+        "question": "What is anomaly detection?",
+        "answer": "Identifying patterns that differ from normal behavior."
+    },
+    {
+        "id": 38,
+        "question": "What is equipment monitoring?",
+        "answer": "Tracking equipment condition and performance."
+    },
+    {
+        "id": 39,
+        "question": "What is a maintenance log?",
+        "answer": "A record of equipment maintenance activities."
+    },
+    {
+        "id": 40,
+        "question": "What is MTBF?",
+        "answer": "Mean time between failures."
+    },
+    {
+        "id": 41,
+        "question": "What is MTTR?",
+        "answer": "Mean time to repair."
+    },
+    {
+        "id": 42,
+        "question": "What is equipment availability?",
+        "answer": "The proportion of time equipment is ready for operation."
+    },
+    {
+        "id": 43,
+        "question": "What is asset management?",
+        "answer": "Managing equipment throughout its operational lifecycle."
+    },
+    {
+        "id": 44,
+        "question": "What is thermal imaging?",
+        "answer": "Using infrared imaging to identify temperature patterns."
+    },
+    {
+        "id": 45,
+        "question": "What is an acoustic sensor?",
+        "answer": "A device used to detect sound signals."
+    },
+    {
+        "id": 46,
+        "question": "What is load monitoring?",
+        "answer": "Tracking the load applied to equipment."
+    },
+    {
+        "id": 47,
+        "question": "What is energy monitoring?",
+        "answer": "Measuring and tracking energy consumption."
+    },
+    {
+        "id": 48,
+        "question": "What is a maintenance alert?",
+        "answer": "A notification indicating that equipment needs attention."
+    },
+    {
+        "id": 49,
+        "question": "What is a digital twin?",
+        "answer": "A virtual representation of a physical asset or system."
+    },
+    {
+        "id": 50,
+        "question": "What is condition-based maintenance?",
+        "answer": "Maintenance based on the actual condition of equipment."
+    }
+]
