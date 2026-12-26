@@ -1,0 +1,42 @@
+[
+    {
+        "query": "Motor ஏன் அதிகமாக சூடாகிறது?",
+        "expected_id": 1
+    },
+    {
+        "query": "Why is the pump losing pressure?",
+        "expected_id": 5
+    },
+    {
+        "query": "Machine failure முன்கூட்டியே எப்படி கண்டறிவது?",
+        "expected_id": 9
+    },
+    {
+        "query": "Why does the conveyor belt slip?",
+        "expected_id": 11
+    },
+    {
+        "query": "Circuit breaker ஏன் trip ஆகிறது?",
+        "expected_id": 18
+    },
+    {
+        "query": "Which sensor detects mechanical vibrations?",
+        "expected_id": 21
+    },
+    {
+        "query": "Sensor accuracy எப்படி check செய்வது?",
+        "expected_id": 23
+    },
+    {
+        "query": "How to identify the root cause of equipment failure?",
+        "expected_id": 35
+    },
+    {
+        "query": "Equipment repair செய்ய சராசரி நேரம் என்ன?",
+        "expected_id": 41
+    },
+    {
+        "query": "What is a virtual representation of a physical machine?",
+        "expected_id": 49
+    }
+]
