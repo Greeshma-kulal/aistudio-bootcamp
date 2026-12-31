@@ -1,0 +1,49 @@
+[
+  {
+    "id": "2",
+    "question": "Why is the motor vibrating?",
+    "status": "answered",
+    "answer": "Possible causes include imbalance, misalignment and worn bearings. [maintenance_manual_1.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.16155769567141026,
+      "Context precision": 0.99999999995
+    },
+    "latency_ms": 10898.89,
+    "tokens": {
+      "input_tokens": 360,
+      "output_tokens": 169,
+      "total_tokens": 529
+    }
+  },
+  {
+    "id": "5",
+    "question": "Why does a pump lose pressure?",
+    "status": "answered",
+    "answer": "Possible causes include blockage, leakage or impeller damage. [maintenance_manual_1.pdf, page 2]",
+    "scores": {
+      "Faithfulness": null,
+      "Answer relevancy": null,
+      "Context precision": null
+    },
+    "latency_ms": 1492.24,
+    "tokens": {
+      "input_tokens": 362,
+      "output_tokens": 169,
+      "total_tokens": 531
+    }
+  },
+  {
+    "id": "13",
+    "question": "Why does a gearbox overheat?",
+    "status": "error",
+    "answer": "LLM request failed: RateLimitError",
+    "scores": {
+      "Faithfulness": null,
+      "Answer relevancy": null,
+      "Context precision": null
+    },
+    "latency_ms": 1215.02,
+    "tokens": {}
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "id": "1",
+    "question": "What causes motor overheating?",
+    "status": "answered",
+    "answer": "Overloading, poor ventilation or bearing friction. [maintenance_manual_1.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.41693990647984075,
+      "Context precision": 0.999999999975
+    },
+    "latency_ms": 7629.32,
+    "tokens": {
+      "input_tokens": 384,
+      "output_tokens": 84,
+      "total_tokens": 468
+    }
+  },
+  {
+    "id": "2",
+    "question": "Why is the motor vibrating?",
+    "status": "answered",
+    "answer": "Possible causes include imbalance, misalignment and worn bearings. [maintenance_manual_1.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.19028547213117789,
+      "Context precision": 0.99999999995
+    },
+    "latency_ms": 7786.73,
+    "tokens": {
+      "input_tokens": 339,
+      "output_tokens": 198,
+      "total_tokens": 537
+    }
+  },
+  {
+    "id": "3",
+    "question": "What causes bearing failure?",
+    "status": "answered",
+    "answer": "Poor lubrication, contamination or excessive load. [maintenance_manual_1.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.610659509864215,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 7513.98,
+    "tokens": {
+      "input_tokens": 380,
+      "output_tokens": 146,
+      "total_tokens": 526
+    }
+  },
+  {
+    "id": "5",
+    "question": "Why does a pump lose pressure?",
+    "status": "answered",
+    "answer": "Possible causes include blockage, leakage or impeller damage. [maintenance_manual_1.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.13924788276371491,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 7709.5,
+    "tokens": {
+      "input_tokens": 341,
+      "output_tokens": 232,
+      "total_tokens": 573
+    }
+  },
+  {
+    "id": "6",
+    "question": "What causes pump cavitation?",
+    "status": "answered",
+    "answer": "Insufficient pressure at the pump inlet. [maintenance_manual_1.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.5868991576555979,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 7631.83,
+    "tokens": {
+      "input_tokens": 385,
+      "output_tokens": 186,
+      "total_tokens": 571
+    }
+  },
+  {
+    "id": "8",
+    "question": "What is preventive maintenance?",
+    "status": "answered",
+    "answer": "FAQ 8: What is preventive maintenance? Scheduled maintenance to reduce equipment failures. [maintenance_manual_1.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999999076,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 7816.02,
+    "tokens": {
+      "input_tokens": 421,
+      "output_tokens": 171,
+      "total_tokens": 592
+    }
+  },
+  {
+    "id": "9",
+    "question": "What is predictive maintenance?",
+    "status": "answered",
+    "answer": "FAQ 9: What is predictive maintenance? Using equipment condition data to predict possible failures. [maintenance_manual_1.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999999029,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 7456.69,
+    "tokens": {
+      "input_tokens": 421,
+      "output_tokens": 138,
+      "total_tokens": 559
+    }
+  },
+  {
+    "id": "10",
+    "question": "What is corrective maintenance?",
+    "status": "answered",
+    "answer": "Repairing equipment after a fault has been detected. [maintenance_manual_1.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.4620610177896105,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 7561.35,
+    "tokens": {
+      "input_tokens": 421,
+      "output_tokens": 74,
+      "total_tokens": 495
+    }
+  },
+  {
+    "id": "11",
+    "question": "Why does a conveyor belt slip?",
+    "status": "answered",
+    "answer": "Incorrect belt tension, wear or contamination. [maintenance_manual_1.pdf, page 4]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.5485437071750418,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 16376.85,
+    "tokens": {
+      "input_tokens": 292,
+      "output_tokens": 135,
+      "total_tokens": 427
+    }
+  },
+  {
+    "id": "13",
+    "question": "Why does a gearbox overheat?",
+    "status": "answered",
+    "answer": "Possible causes include inadequate lubrication or excessive load. [maintenance_manual_1.pdf, page 4]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.13911716016719117,
+      "Context precision": 0.9999999999666667
+    },
+    "latency_ms": 1731.88,
+    "tokens": {
+      "input_tokens": 384,
+      "output_tokens": 384,
+      "total_tokens": 768
+    }
+  },
+  {
+    "id": "16",
+    "question": "What is an emergency stop?",
+    "status": "answered",
+    "answer": "A safety control used to stop equipment in an emergency. [maintenance_manual_1.pdf, page 5]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.7368936421754775,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1544.77,
+    "tokens": {
+      "input_tokens": 249,
+      "output_tokens": 115,
+      "total_tokens": 364
+    }
+  },
+  {
+    "id": "18",
+    "question": "Why does a circuit breaker trip?",
+    "status": "answered",
+    "answer": "FAQ 18: Why does a circuit breaker trip? Overcurrent, short circuits or other electrical faults. [maintenance_manual_2.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999999228,
+      "Context precision": 0.99999999995
+    },
+    "latency_ms": 1693.32,
+    "tokens": {
+      "input_tokens": 294,
+      "output_tokens": 165,
+      "total_tokens": 459
+    }
+  },
+  {
+    "id": "19",
+    "question": "What is a pressure sensor?",
+    "status": "answered",
+    "answer": "FAQ 19: What is a pressure sensor? A device that measures fluid or gas pressure. [maintenance_manual_2.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999999017,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1938.13,
+    "tokens": {
+      "input_tokens": 422,
+      "output_tokens": 216,
+      "total_tokens": 638
+    }
+  },
+  {
+    "id": "21",
+    "question": "What is a vibration sensor?",
+    "status": "answered",
+    "answer": "A device that measures mechanical vibration. [maintenance_manual_2.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.8298587243868846,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1888.42,
+    "tokens": {
+      "input_tokens": 422,
+      "output_tokens": 140,
+      "total_tokens": 562
+    }
+  },
+  {
+    "id": "23",
+    "question": "What is sensor calibration?",
+    "status": "answered",
+    "answer": "FAQ 23: What is sensor calibration? Checking sensor readings against a known reference. [maintenance_manual_2.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999999493,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1528.7,
+    "tokens": {
+      "input_tokens": 418,
+      "output_tokens": 160,
+      "total_tokens": 578
+    }
+  },
+  {
+    "id": "24",
+    "question": "What is PLC?",
+    "status": "answered",
+    "answer": "A programmable logic controller used for industrial automation. [maintenance_manual_2.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.45038939055769306,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1633.23,
+    "tokens": {
+      "input_tokens": 243,
+      "output_tokens": 167,
+      "total_tokens": 410
+    }
+  },
+  {
+    "id": "25",
+    "question": "What is SCADA?",
+    "status": "answered",
+    "answer": "A system for supervisory control and data acquisition. [maintenance_manual_2.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.43700687085593737,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1418.32,
+    "tokens": {
+      "input_tokens": 245,
+      "output_tokens": 114,
+      "total_tokens": 359
+    }
+  },
+  {
+    "id": "26",
+    "question": "What is industrial IoT?",
+    "status": "answered",
+    "answer": "Connected industrial devices that exchange operational data. [maintenance_manual_2.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.6476556088148498,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1371.4,
+    "tokens": {
+      "input_tokens": 246,
+      "output_tokens": 114,
+      "total_tokens": 360
+    }
+  },
+  {
+    "id": "27",
+    "question": "What causes hydraulic leakage?",
+    "status": "answered",
+    "answer": "Damaged seals, loose connections or worn components. [maintenance_manual_2.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.33847859805344654,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1835.01,
+    "tokens": {
+      "input_tokens": 292,
+      "output_tokens": 276,
+      "total_tokens": 568
+    }
+  },
+  {
+    "id": "29",
+    "question": "What is lubrication?",
+    "status": "answered",
+    "answer": "Applying lubricant to reduce friction between moving surfaces. [maintenance_manual_2.pdf, page 4]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.8125214767483073,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 8129.34,
+    "tokens": {
+      "input_tokens": 243,
+      "output_tokens": 169,
+      "total_tokens": 412
+    }
+  },
+  {
+    "id": "31",
+    "question": "What is corrosion?",
+    "status": "answered",
+    "answer": "Material deterioration caused by chemical or environmental reactions. [maintenance_manual_2.pdf, page 4]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.4806478640848159,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1393.9,
+    "tokens": {
+      "input_tokens": 243,
+      "output_tokens": 174,
+      "total_tokens": 417
+    }
+  },
+  {
+    "id": "33",
+    "question": "What is a maintenance schedule?",
+    "status": "answered",
+    "answer": "A planned timetable for maintenance activities. [maintenance_manual_2.pdf, page 5]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.0,
+      "Context precision": 0.99999999995
+    },
+    "latency_ms": 865.06,
+    "tokens": {
+      "input_tokens": 418,
+      "output_tokens": 156,
+      "total_tokens": 574
+    }
+  },
+  {
+    "id": "35",
+    "question": "What is root cause analysis?",
+    "status": "answered",
+    "answer": "A method for identifying the underlying cause of a problem. [maintenance_manual_3.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.5764983512408305,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 4417.59,
+    "tokens": {
+      "input_tokens": 249,
+      "output_tokens": 228,
+      "total_tokens": 477
+    }
+  },
+  {
+    "id": "36",
+    "question": "What is fault detection?",
+    "status": "answered",
+    "answer": "FAQ 36: What is fault detection? Identifying abnormal equipment conditions. [maintenance_manual_3.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999998721,
+      "Context precision": 0.9166666666361111
+    },
+    "latency_ms": 1345.78,
+    "tokens": {
+      "input_tokens": 376,
+      "output_tokens": 176,
+      "total_tokens": 552
+    }
+  },
+  {
+    "id": "37",
+    "question": "What is anomaly detection?",
+    "status": "answered",
+    "answer": "Identifying patterns that differ from normal behavior. [maintenance_manual_3.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.3753050969267216,
+      "Context precision": 0.99999999995
+    },
+    "latency_ms": 2187.67,
+    "tokens": {
+      "input_tokens": 331,
+      "output_tokens": 174,
+      "total_tokens": 505
+    }
+  },
+  {
+    "id": "39",
+    "question": "What is a maintenance log?",
+    "status": "answered",
+    "answer": "A record of equipment maintenance activities. [maintenance_manual_3.pdf, page 2]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.6166983449259494,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1582.43,
+    "tokens": {
+      "input_tokens": 410,
+      "output_tokens": 93,
+      "total_tokens": 503
+    }
+  },
+  {
+    "id": "40",
+    "question": "What is MTBF?",
+    "status": "answered",
+    "answer": "Mean time between failures. [maintenance_manual_3.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 0.0,
+      "Answer relevancy": 0.1212950509743792,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1238.87,
+    "tokens": {
+      "input_tokens": 241,
+      "output_tokens": 104,
+      "total_tokens": 345
+    }
+  },
+  {
+    "id": "41",
+    "question": "What is MTTR?",
+    "status": "answered",
+    "answer": "FAQ 41: What is MTTR? Mean time to repair. [maintenance_manual_3.pdf, page 3]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9524988012276738,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1291.53,
+    "tokens": {
+      "input_tokens": 241,
+      "output_tokens": 298,
+      "total_tokens": 539
+    }
+  },
+  {
+    "id": "49",
+    "question": "What is a digital twin?",
+    "status": "answered",
+    "answer": "A virtual representation of a physical asset or system. [maintenance_manual_3.pdf, page 4]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.9999999999998996,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1161.55,
+    "tokens": {
+      "input_tokens": 248,
+      "output_tokens": 67,
+      "total_tokens": 315
+    }
+  },
+  {
+    "id": "50",
+    "question": "What is condition-based maintenance?",
+    "status": "answered",
+    "answer": "Maintenance based on the actual condition of equipment. [maintenance_manual_3.pdf, page 5]",
+    "scores": {
+      "Faithfulness": 1.0,
+      "Answer relevancy": 0.7564732128821996,
+      "Context precision": 0.9999999999
+    },
+    "latency_ms": 1726.86,
+    "tokens": {
+      "input_tokens": 393,
+      "output_tokens": 125,
+      "total_tokens": 518
+    }
+  }
+]
