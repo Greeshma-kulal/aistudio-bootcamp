@@ -1,0 +1,31 @@
+id,question,expected_answer,source,page
+1,What causes motor overheating?,"Overloading, poor ventilation or bearing friction.",maintenance_manual_1.pdf,2
+2,Why is the motor vibrating?,"Possible causes include imbalance, misalignment and worn bearings.",maintenance_manual_1.pdf,2
+3,What causes bearing failure?,"Poor lubrication, contamination or excessive load.",maintenance_manual_1.pdf,2
+5,Why does a pump lose pressure?,"Possible causes include blockage, leakage or impeller damage.",maintenance_manual_1.pdf,2
+6,What causes pump cavitation?,Insufficient pressure at the pump inlet.,maintenance_manual_1.pdf,3
+8,What is preventive maintenance?,Scheduled maintenance to reduce equipment failures.,maintenance_manual_1.pdf,3
+9,What is predictive maintenance?,Using equipment condition data to predict possible failures.,maintenance_manual_1.pdf,3
+10,What is corrective maintenance?,Repairing equipment after a fault has been detected.,maintenance_manual_1.pdf,3
+11,Why does a conveyor belt slip?,"Incorrect belt tension, wear or contamination.",maintenance_manual_1.pdf,4
+13,Why does a gearbox overheat?,Possible causes include inadequate lubrication or excessive load.,maintenance_manual_1.pdf,4
+16,What is an emergency stop?,A safety control used to stop equipment in an emergency.,maintenance_manual_1.pdf,5
+18,Why does a circuit breaker trip?,"Overcurrent, short circuits or other electrical faults.",maintenance_manual_2.pdf,2
+19,What is a pressure sensor?,A device that measures fluid or gas pressure.,maintenance_manual_2.pdf,2
+21,What is a vibration sensor?,A device that measures mechanical vibration.,maintenance_manual_2.pdf,2
+23,What is sensor calibration?,Checking sensor readings against a known reference.,maintenance_manual_2.pdf,3
+24,What is PLC?,A programmable logic controller used for industrial automation.,maintenance_manual_2.pdf,3
+25,What is SCADA?,A system for supervisory control and data acquisition.,maintenance_manual_2.pdf,3
+26,What is industrial IoT?,Connected industrial devices that exchange operational data.,maintenance_manual_2.pdf,3
+27,What causes hydraulic leakage?,"Damaged seals, loose connections or worn components.",maintenance_manual_2.pdf,3
+29,What is lubrication?,Applying lubricant to reduce friction between moving surfaces.,maintenance_manual_2.pdf,4
+31,What is corrosion?,Material deterioration caused by chemical or environmental reactions.,maintenance_manual_2.pdf,4
+33,What is a maintenance schedule?,A planned timetable for maintenance activities.,maintenance_manual_2.pdf,5
+35,What is root cause analysis?,A method for identifying the underlying cause of a problem.,maintenance_manual_3.pdf,2
+36,What is fault detection?,Identifying abnormal equipment conditions.,maintenance_manual_3.pdf,2
+37,What is anomaly detection?,Identifying patterns that differ from normal behavior.,maintenance_manual_3.pdf,2
+39,What is a maintenance log?,A record of equipment maintenance activities.,maintenance_manual_3.pdf,2
+40,What is MTBF?,Mean time between failures.,maintenance_manual_3.pdf,3
+41,What is MTTR?,Mean time to repair.,maintenance_manual_3.pdf,3
+49,What is a digital twin?,A virtual representation of a physical asset or system.,maintenance_manual_3.pdf,4
+50,What is condition-based maintenance?,Maintenance based on the actual condition of equipment.,maintenance_manual_3.pdf,5
